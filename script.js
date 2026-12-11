@@ -285,8 +285,8 @@ const musicNext    = document.getElementById('musicNext');
 const songs = [
 
   { title: '老男孩',   src: 'https://v6.gh-proxy.org/https://github.com/MiHuan188/birthday/blob/main/laonanhai.mp3' },
-  { title: '野心',   src: 'https://360.avuoo.com/view.php/295c355625f6846a8b53c71edfaf295e.mp3' },
-  { title: '心似烟火', src: 'https://360.avuoo.com/view.php/6a05a44b7d927785cb2138028b092994.mp3' }
+  { title: '野心',   src: 'https://v6.gh-proxy.org/https://github.com/MiHuan188/birthday/blob/main/yexin.mp3' },
+  { title: '心似烟火', src: 'https://v6.gh-proxy.org/https://github.com/MiHuan188/birthday/blob/main/xinshiyanhuo.mp3' }
   
 ];
 let currentSong = 0;
